@@ -1,0 +1,171 @@
+/* ================= FOOTER MAIN ================= */
+
+body{
+  width: 100vw;
+}
+.footer {
+  background: #e8dccb;
+  padding: 60px 80px 0;
+  font-family: "Poppins", sans-serif;
+  color: #333;
+}
+
+/* ================= CONTAINER ================= */
+.footer-container {
+  display: flex;
+  justify-content: space-between;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+/* ================= LEFT SECTION ================= */
+.footer-left {
+  flex: 1.2;
+  min-width: 260px;
+
+}
+
+.logo-box img {
+  max-width: 180px;
+  height: auto;
+}
+
+.description {
+  margin-top: 15px;
+  font-size: 18px;
+  line-height: 1.6;
+  color: #666;
+}
+
+/* ================= LINKS ================= */
+.footer-links {
+  flex: 1;
+  min-width: 200px;
+}
+
+.footer-links h4 {
+  font-size: 18px;
+  margin-bottom: 15px;
+  font-weight: 600;
+}
+
+.footer-links ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-links ul li {
+  font-size: 16px;
+  margin-bottom: 8px;
+  cursor: pointer;
+  color: #555;
+  transition: 0.3s;
+}
+
+.footer-links ul li:hover {
+  color: #c89b3c;
+}
+
+.footer-links p {
+  font-size: 16px;
+  margin-bottom: 8px;
+  color: #555;
+ letter-spacing: 2px;
+}
+
+/* ================= SOCIAL ICONS ================= */
+.svg {
+  margin-top: 10px;
+}
+
+.svg svg {
+  margin-right: 12px;
+  cursor: pointer;
+  color: #555;
+  transition: 0.3s;
+}
+
+.svg svg:hover {
+  color: #c89b3c;
+  transform: scale(1.1);
+}
+
+/* ================= BOTTOM BAR ================= */
+.footer-bottom {
+  margin-top: 40px;
+  padding: 15px 0;
+  border-top: 1px solid #d5c8b5;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  font-size: 13px;
+  color: #666;
+}
+
+.footer-bottom span {
+  margin-right: 10px;
+}
+
+.divider {
+  margin: 0 8px;
+}
+
+/* ================= DEVELOPER BAR ================= */
+.developer-bar {
+  background: #c89b3c;
+  color: #fff;
+  text-align: center;
+  padding: 12px 0;
+  font-size: 12px;
+  letter-spacing: 1px;
+
+  width: 100vw;              /* full screen width */
+  margin-left: calc(-50vw + 50%); /* footer ke padding ko cancel karega */
+}
+
+/* ================= RESPONSIVE ================= */
+
+/* Tablet */
+@media (max-width: 992px) {
+  .footer {
+    padding: 50px 40px 0;
+  }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .footer-container {
+    flex-direction: column;
+    gap: 30px;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    text-align: center;
+    gap: 10px;
+  }
+
+  .developer-bar {
+    font-size: 11px;
+ 
+
+  }
+}
+
+/* Small Mobile */
+@media (max-width: 480px) {
+  .footer {
+    padding: 40px 20px 0;
+  }
+
+  .footer-links h4 {
+    font-size: 15px;
+  }
+
+  .footer-links ul li,
+  .footer-links p,
+  .description {
+    font-size: 13px;
+  }
+}
